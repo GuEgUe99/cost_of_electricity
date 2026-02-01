@@ -51,7 +51,8 @@ fun MyScreen(modifier: Modifier = Modifier) {
         Slider(
             value = priceSlider,
             onValueChange = { priceSlider = it },
-            valueRange = 1f..100f
+            valueRange = 1f..100f,
+            modifier = Modifier.padding(horizontal = 22.dp)
         )
 
         // VAT checkbox
